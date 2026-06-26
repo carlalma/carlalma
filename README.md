@@ -1,5 +1,5 @@
 # 👋 ¡Hola, soy Carla! <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZzM0NzFvamNoeWJzM25mbzZ2NDNsd3lrZWY5cG96NGI1dTBqcHFpMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/ObNTw8Uzwy6KQ/giphy.gif" width="40" height="40" />
-Recien graduada en Ingeniría Informática. Soy una apasionada del desarrollo de software con experiencia en varios lenguajes y tecnologías. Siempre estoy explorando nuevas herramientas y ampliando mis habilidades. 🚀
+Recien graduada en Ingeniería Informática. Soy una apasionada del desarrollo de software con experiencia en varios lenguajes y tecnologías. Siempre estoy explorando nuevas herramientas y ampliando mis habilidades. 🚀
 ## 🛠️ Tecnologías y herramientas
 
 ### Lenguajes
@@ -26,7 +26,7 @@ Recien graduada en Ingeniría Informática. Soy una apasionada del desarrollo de
 - 📖 Aprender algo nuevo cada día es mi lema.
 - 🎮 En mi tiempo libre, disfruto de los videojuegos y de la lectura.
 
-## 🌱 Actualmente
+## Actualmente
 
 Estoy profundizando en:
 
