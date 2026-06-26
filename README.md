@@ -10,14 +10,14 @@ Soy una apasionada del desarrollo de software con experiencia en varios lenguaje
 - 🎮 En mi tiempo libre, disfruto de los videojuegos y de la lectura.
   
   <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlaalma&layout=compact&theme=radical" alt="Lenguajes más usados"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlalma&layout=compact&theme=radical" alt="Lenguajes más usados"/>
 </p>
 
  *"El mejor camino para predecir el futuro es crearlo."* – Peter Drucker
 
 
 <!--
-**carlaalma/carlaalma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**carlalma/carlalma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
